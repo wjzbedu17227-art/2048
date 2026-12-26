@@ -1,0 +1,68 @@
+/* Deep blue theme. Loaded after main.css on desktop and mobile. */
+:root {
+  --page: #081426;
+  --panel: #102a49;
+  --board: #15385e;
+  --cell: #204a74;
+  --text: #d5e7ff;
+  --muted: #a8c4e6;
+  --accent: #5db8ff;
+}
+
+html {
+  min-height: 100%;
+  background: radial-gradient(ellipse at 50% 0%, #153a63 0%, var(--page) 70%);
+  background-attachment: fixed;
+}
+body {
+  background: transparent;
+  color: var(--text);
+  font-family: "Clear Sans", "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+}
+h1.title {
+  color: #e7f3ff;
+  text-shadow: 0 3px 20px rgba(75, 165, 255, .22);
+}
+a { color: var(--accent); }
+hr { border-bottom-color: #315477; }
+.score-container, .best-container {
+  background: #1b4875;
+  color: #fff;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.12);
+}
+.score-container:after { content: "得分"; color: #c1ddff; }
+.best-container:after { content: "最高分"; color: #c1ddff; }
+.score-container .score-addition { color: #87caff; }
+.game-container {
+  background: var(--board);
+  box-shadow: 0 16px 40px rgba(0, 5, 20, .38), inset 0 0 0 1px #2d5984;
+}
+.grid-cell { background: var(--cell); }
+.restart-button, .game-container .game-message a {
+  background: #2466a9;
+  color: #fff;
+  text-decoration: none;
+}
+.restart-button:hover, .game-container .game-message a:hover { background: #3181ce; }
+a:focus-visible { outline: 3px solid #87caff; outline-offset: 3px; }
+.game-container .game-message { background: rgba(12, 34, 59, .88); color: #e7f3ff; }
+.game-container .game-message.game-won { background: rgba(23, 75, 133, .92); color: #fff; }
+.tile .tile-inner { background: #cce5ff; color: #12365c; }
+.tile.tile-2 .tile-inner { background: #cce5ff; color: #12365c; }
+.tile.tile-4 .tile-inner { background: #a9d3ff; color: #12365c; }
+.tile.tile-8 .tile-inner { background: #83b8f2; color: #102c50; }
+.tile.tile-16 .tile-inner { background: #2566ad; color: #fff; }
+.tile.tile-32 .tile-inner { background: #24579f; color: #fff; }
+.tile.tile-64 .tile-inner { background: #234b91; color: #fff; }
+.tile.tile-128 .tile-inner { background: #244789; color: #fff; }
+.tile.tile-256 .tile-inner { background: #244fa1; color: #fff; }
+.tile.tile-512 .tile-inner { background: #285db6; color: #fff; }
+.tile.tile-1024 .tile-inner { background: #1d559f; color: #fff; }
+.tile.tile-2048 .tile-inner { background: #174485; color: #fff; }
+.tile.tile-super .tile-inner { background: #102d60; color: #fff; }
+.tile .tile-inner { box-shadow: inset 0 0 0 1px rgba(255,255,255,.12); }
+.tile.tile-128 .tile-inner, .tile.tile-256 .tile-inner,
+.tile.tile-512 .tile-inner, .tile.tile-1024 .tile-inner,
+.tile.tile-2048 .tile-inner, .tile.tile-super .tile-inner {
+  box-shadow: 0 0 18px rgba(65, 155, 255, .28), inset 0 0 0 1px rgba(255,255,255,.18);
+}
